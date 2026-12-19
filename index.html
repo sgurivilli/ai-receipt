@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AI receipt</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="author" content="Swaroop Gurivilli">
+<meta name="description" content="A demo receipt patients can answer: what an AI assistant saw in their record, and what it was refused.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<section>
+  <h1>See what the AI saw. Then answer it.</h1>
+  <p>Maya's clinic uses AI assistants. Each one leaves her a receipt. Tap <b>Don't share</b> on any line, then run the assistant again.</p>
+  <div class="pick" id="pick" role="group" aria-label="Choose an assistant"></div>
+  <button id="run"></button>
+</section>
+
+<section id="out" aria-live="polite">
+  <div class="slot"></div>
+  <div class="paper" id="paper"></div>
+  <p id="tip"></p>
+</section>
+
+<section id="side">
+  <div><h2>Maya's rules</h2><p>Her answers can only take access away, never add it.</p><ul id="rules"></ul></div>
+  <div><h2>Earlier receipts</h2><ul id="old"></ul></div>
+</section>
+</main>
+<footer><div>
+  <p><b>This is a demo.</b> Maya and everything in her record are made up, and the assistants are simple scripts, not live AI. Your taps stay in this browser.</p>
+  <p>It covers office tasks only. Hiding a medication from an AI that checks drug interactions could hurt someone.</p>
+  <button id="reset">Start over</button>
+  <p class="own">© 2026 Swaroop Gurivilli. <a href="https://github.com/sgurivilli/ai-receipt" rel="noopener noreferrer">View the code</a></p>
+</div></footer>
+
+<script src="app.js"></script>
+</body>
+</html>
