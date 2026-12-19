@@ -13,7 +13,7 @@ A receipt for patients that shows what an AI assistant saw in their medical reco
 
 - **App:** open the [live demo](https://sgurivilli.github.io/ai-receipt/). Tap **Don't share** on a line, then run the assistant again.
 - **Gateway demo:** run `python3 ai_receipt.py`. It needs Python 3.9 or later and no packages.
-- **Tests:** run `python3 -m unittest`.
+- **Tests:** run `python3 -m unittest`. GitHub also runs them on every pull request and every push to `main`.
 
 ## How it works
 
